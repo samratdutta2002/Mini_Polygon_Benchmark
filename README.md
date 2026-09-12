@@ -8,14 +8,14 @@ path planning (CPP) algorithm described in:
 
 ## Contents
 
-├── Polygons/               505 simple polygon files, "(x, y)" per line
+├── Polygons/                             505 simple polygon files, "(x, y)" per line
 ├── Results/
-│   ├── Situation_1.xlsx     Fixed width, rotation OFF
-│   ├── Situation_2.xlsx     Fixed width, rotation ON
-│   ├── Situation_3.xlsx     Proportional width, rotation OFF
-│   └── Situation_4.xlsx     Proportional width, rotation ON
+│   ├── Situation_1.xlsx                   Fixed width, rotation OFF
+│   ├── Situation_2.xlsx                   Fixed width, rotation ON
+│   ├── Situation_3.xlsx                   Proportional width, rotation OFF
+│   └── Situation_4.xlsx                   Proportional width, rotation ON
 ├── HeatMaps/
-│   ├── Situation_1/ ... Situation_4/    coverage heatmap PNG per polygon
+│   ├── Situation_1/ ... Situation_4/      coverage heatmap PNG per polygon
 └── README.md
 
 ## Benchmark construction
