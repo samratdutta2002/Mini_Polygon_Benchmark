@@ -1,5 +1,7 @@
 # Coverage Path Planning — Randomised Mini Polygon Benchmark
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25223365.svg)](https://doi.org/10.5281/zenodo.25223365)
+
 This repository contains the randomised polygon benchmark used to evaluate
 generalisation of the rotation-based boustrophedon decomposition coverage
 path planning (CPP) algorithm described in:
@@ -98,6 +100,10 @@ Each polygon `.txt` file lists vertices in order, one per line:
 ## Licence
 
 This dataset is released under the [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) licence. If you use this benchmark, please cite the paper above.
+
+## Citation
+Please cite the manuscript above and, for the software and data, the archived release
+(https://doi.org/10.5281/zenodo.25223364). 
 
 ## Contact
 
