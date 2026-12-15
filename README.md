@@ -45,12 +45,12 @@ buffer) at the robot radii actually used in this benchmark, and retained
 only if the erosion left a single, valid, simply connected polygon. This
 prevents the inward robot-footprint offset from fragmenting the polygon
 into multiple disjoint components during path planning. The corpus spans
-4–65 vertices, 0–24 reflex vertices, area 17.3–2696.8 units², and aspect
-ratio 0.45–5.87.
+4–65 vertices, 0–16 reflex vertices, area 50.17-3894 units², and aspect
+ratio 0.68–5.87.
 
 ## Experimental configurations
 
-All four `Situation_*.xlsx` files report results for the **same 943
+All four `Situation_*.xlsx` files report results for the **same 505
 polygons, in the same order**, allowing paired statistical comparison.
 
 | Configuration | Robot width | Rotation |
@@ -60,7 +60,7 @@ polygons, in the same order**, allowing paired statistical comparison.
 | Situation 3 | Proportional, robot area = 0.05% of polygon area | OFF |
 | Situation 4 | Proportional, robot area = 0.05% of polygon area | ON |
 
-Turn penalty $\alpha = 1$ was kept for Situation 1 and 2, and $\alpha = 2$ for Situation 3 and 4. The overlap ratio $\lambda = 15\%$ were held
+Turn penalty $\alpha = 1$ was kept for Situations 1 and 2, and $\alpha = 2$ for Situations 3 and 4. The overlap ratio $\lambda = 15\%$ were held
 constant across all four configurations.
 
 ## File format
