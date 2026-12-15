@@ -1,0 +1,12 @@
+{
+  "title": "Mini Polygon Benchmark for Coverage Path Planning",
+  "upload_type": "dataset",
+  "description": "505 simple polygons and simulation results for evaluating coverage path planning.",
+  "creators": [
+    {"name": "Dutta, Samrat", "affiliation": "University of Calcutta", "orcid": "0009-0000-2403-7025"},
+    {"name": "Roy, Soumen", "orcid": "0000-0003-0223-8904"},
+    {"name": "Pal, Rajat Kumar", "orcid": "0000-0001-9838-6500"}
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["coverage path planning", "polygon benchmark", "robotics"]
+}
